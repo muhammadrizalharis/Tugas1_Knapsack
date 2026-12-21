@@ -1,15 +1,17 @@
 import pandas as pd
 import time
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 # ==============================
 # KONFIGURASI
 # ==============================
-DATASET_PATH = r"D:\DATA_RIZAL\KAMPUS\SEMESTER_5\DESAIN_DAN_ANALISIS_ALGORITMA\dataset_knapsack_tas_mahasiswa_informatika.csv"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATASET_PATH = BASE_DIR / "DATA" / "dataset_knapsack_tas_mahasiswa_informatika.csv"
 
-OUTPUT_TABLE = r"D:\DATA_RIZAL\KAMPUS\SEMESTER_5\DESAIN_DAN_ANALISIS_ALGORITMA\tabel_perbandingan_bruteforce_vs_backtracking_ms.csv"
-OUTPUT_GRAPH_TIME = r"D:\DATA_RIZAL\KAMPUS\SEMESTER_5\DESAIN_DAN_ANALISIS_ALGORITMA\grafik_waktu_ms_bruteforce_vs_backtracking.png"
-OUTPUT_GRAPH_NODE = r"D:\DATA_RIZAL\KAMPUS\SEMESTER_5\DESAIN_DAN_ANALISIS_ALGORITMA\grafik_node_bruteforce_vs_backtracking.png"
+OUTPUT_TABLE = BASE_DIR / "TABEL_OUTPUT" / "tabel_perbandingan_bruteforce_vs_backtracking_ms.csv"
+OUTPUT_GRAPH_TIME = BASE_DIR / "FIGURE" / "grafik_waktu_ms_bruteforce_vs_backtracking.png"
+OUTPUT_GRAPH_NODE = BASE_DIR / "FIGURE" / "grafik_node_bruteforce_vs_backtracking.png"
 
 CAPACITY = 7.0
 
